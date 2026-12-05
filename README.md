@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm krarosop
 
-<!--
-**krarosop/krarosop** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build small Android apps and web tools with AI, turning everyday ideas into working products.
 
-Here are some ideas to get you started:
+## Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI English Teacher — speaking practice app with lessons, roleplay, and free conversation
+- Our Excel / Our Word / Our PowerPoint — lightweight office apps for Android
+- Art Check — AI-assisted artwork analysis from photos
+- Our Teacher — explains text and HTML files step by step
+- Script Factory — short-form video script generator
+- Work Order Dashboard — status, priority, search, and detail views for task tracking
+
+## Interests
+
+- AI agents and coding tools
+- Android apps
+- Language learning
+- Practical tools for everyday work
